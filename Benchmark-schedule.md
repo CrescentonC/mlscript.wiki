@@ -1,5 +1,7 @@
 ## Scheduled benchmark port
 
+## Benchmarks we decided *not* to port
+
 
 ### Jul week 3
 
@@ -73,6 +75,7 @@
 
  - [ ] *TODO*
  - [ ] *TODO*
+
 
 
 
