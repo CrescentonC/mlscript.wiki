@@ -3,9 +3,10 @@
 
 ## Backlog
 
+ - kahan
  - wheel-sieve1
-
- - ... TODO
+ - wheel-sieve2
+ - x2n1
 
 
 ## Benchmarks we decided *not* to port
@@ -13,77 +14,87 @@
 
 ### Jul week 3
 
- - [ ] *TODO*
- - [ ] *TODO*
+ - [ ] integrate
+ - [ ] paraffins
+ - [ ] tak
 
 ### Jul week 4
 
- - [ ] *TODO*
- - [ ] *TODO*
+ - [ ] atom
+ - [ ] awards
+ - [ ] banner
 
 
 ### Aug week 1
 
- - [ ] *TODO*
- - [ ] *TODO*
+ - [ ] boyer
+ - [ ] boyer2
+ - [ ] cichelli
 
 ### Aug week 2
 
- - [ ] *TODO*
- - [ ] *TODO*
+ - [ ] circsim
+ - [ ] constraints
+ - [ ] cryptarithm2
 
 ### Aug week 3
 
- - [ ] *TODO*
- - [ ] *TODO*
+ - [ ] cse
+ - [ ] dom-lt
+ - [ ] eliza
 
 ### Aug week 4
 
- - [ ] *TODO*
- - [ ] *TODO*
+ - [ ] exact-reals
+ - [ ] expert
+ - [ ] fft2
 
 
 ### Sep week 1
 
- - [ ] *TODO*
- - [ ] *TODO*
+ - [ ] fibheaps
+ - [ ] fish
+ - [ ] knights
 
 ### Sep week 2
 
- - [ ] *TODO*
- - [ ] *TODO*
+ - [ ] lambda
+ - [ ] last-piece
+ - [ ] mandel
 
 ### Sep week 3
 
- - [ ] *TODO*
- - [ ] *TODO*
+ - [ ] mandel2
+ - [ ] mate
+ - [ ] minimax
 
 ### Sep week 4
 
- - [ ] *TODO*
- - [ ] *TODO*
+ - [ ] multiplier
+ - [ ] para
+ - [ ] power
 
 
 ### Oct week 1
 
- - [ ] *TODO*
- - [ ] *TODO*
+ - [ ] pretty
+ - [ ] primetest
+ - [ ] puzzle
 
 ### Oct week 2
 
- - [ ] *TODO*
- - [ ] *TODO*
+ - [ ] rewrite
+ - [ ] scc
+ - [ ] secretary
 
 ### Oct week 3
 
- - [ ] *TODO*
- - [ ] *TODO*
+ - [ ] simple
+ - [ ] sorting
+ - [ ] sphere
 
 ### Oct week 4
 
+ - [ ] treejoin
  - [ ] *TODO*
  - [ ] *TODO*
-
-
-
-
