@@ -14,9 +14,9 @@
 
 ### Jul week 3
 
- - [ ] integrate
- - [ ] paraffins
- - [ ] tak
+ - [x] integrate
+ - [x] paraffins
+ - [x] tak
 
 ### Jul week 4
 
