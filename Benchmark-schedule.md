@@ -20,9 +20,9 @@
 
 ### Jul week 4
 
- - [ ] atom
- - [ ] awards
- - [ ] banner
+ - [x] atom
+ - [x] awards
+ - [x] banner
 
 
 ### Aug week 1
