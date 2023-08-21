@@ -15,7 +15,7 @@
 ### Jul week 3
 
  - [x] integrate
- - [x] paraffins
+ - [x] paraffins (**NOTE: dynamic-programming arrays implemented as lists in the port!**)
  - [x] tak
 
 ### Jul week 4
