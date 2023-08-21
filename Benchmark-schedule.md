@@ -27,14 +27,14 @@
 
 ### Aug week 1
 
- - [ ] boyer
- - [ ] boyer2
- - [ ] cichelli
+ - [x] boyer
+ - [x] boyer2
+ - [x] cichelli
 
 ### Aug week 2
 
- - [ ] circsim
- - [ ] constraints
+ - [x] circsim
+ - [x] constraints
  - [ ] cryptarithm2
 
 ### Aug week 3
