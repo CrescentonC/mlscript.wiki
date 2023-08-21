@@ -50,51 +50,57 @@
  - [ ] fft2
 
 
-### Sep week 1
+### Aug week 5
 
  - [ ] fibheaps
  - [ ] fish
  - [ ] knights
 
-### Sep week 2
+### Sep week 1
 
  - [ ] lambda
  - [ ] last-piece
  - [ ] mandel
 
-### Sep week 3
+### Sep week 2
 
  - [ ] mandel2
  - [ ] mate
  - [ ] minimax
 
-### Sep week 4
+### Sep week 3
 
  - [ ] multiplier
  - [ ] para
  - [ ] power
 
-
-### Oct week 1
+### Sep week 4
 
  - [ ] pretty
  - [ ] primetest
  - [ ] puzzle
 
-### Oct week 2
+### Oct week 1
 
  - [ ] rewrite
  - [ ] scc
  - [ ] secretary
 
-### Oct week 3
+### Oct week 2
 
  - [ ] simple
  - [ ] sorting
  - [ ] sphere
 
-### Oct week 4
+### Oct week 3
 
  - [ ] treejoin
  - [ ] *TODO*
  - [ ] *TODO*
+ 
+ ### Oct week 4
+ 
+ ### Oct week 5
+ 
+ 
+ 
