@@ -35,13 +35,13 @@
 
  - [x] circsim
  - [x] constraints
- - [ ] cryptarithm2
+ - [x] cryptarithm2
 
 ### Aug week 3
 
- - [ ] cse
+ - [x] cse
  - [ ] dom-lt
- - [ ] eliza
+ - [x] eliza
 
 ### Aug week 4
 
