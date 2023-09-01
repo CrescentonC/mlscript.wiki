@@ -46,15 +46,15 @@
 ### Aug week 4
 
  - [ ] exact-reals
- - [ ] expert
+ - [x] expert
  - [ ] fft2
 
 
 ### Aug week 5
 
  - [ ] fibheaps
- - [ ] fish
- - [ ] knights
+ - [x] fish
+ - [x] knights
 
 ### Sep week 1
 
@@ -64,7 +64,7 @@
 
 ### Sep week 2
 
- - [ ] mandel2
+ - [x] mandel2
  - [ ] mate
  - [ ] minimax
 
