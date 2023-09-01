@@ -46,7 +46,7 @@
 ### Aug week 4
 
  - [ ] exact-reals (TODO: Ratio)
- - [x] expert
+ - [x] expert (need fix)
  - [ ] fft2 (TODO: Complex numbers)
 
 
