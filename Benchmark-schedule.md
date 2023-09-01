@@ -40,14 +40,14 @@
 ### Aug week 3
 
  - [x] cse
- - [ ] dom-lt
+ - [ ] dom-lt (TODO: Map/Set)
  - [x] eliza
 
 ### Aug week 4
 
- - [ ] exact-reals
+ - [ ] exact-reals (TODO: Ratio)
  - [x] expert
- - [ ] fft2
+ - [ ] fft2 (TODO: Complex numbers)
 
 
 ### Aug week 5
