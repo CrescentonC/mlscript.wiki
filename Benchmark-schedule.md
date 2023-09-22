@@ -58,15 +58,15 @@
 
 ### Sep week 1
 
- - [ ] lambda
- - [ ] last-piece
- - [ ] mandel
+ - [x] lambda
+ - [x] last-piece
+ - [x] mandel
 
 ### Sep week 2
 
  - [x] mandel2
- - [ ] mate
- - [ ] minimax
+ - [x] mate
+ - [x] minimax
 
 ### Sep week 3
 
