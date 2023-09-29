@@ -70,19 +70,19 @@
 
 ### Sep week 3
 
- - [ ] multiplier
- - [ ] para
- - [ ] power
+ - [ ] multiplier (too lazy)
+ - [x] para
+ - [x] power
 
 ### Sep week 4
 
- - [ ] pretty
- - [ ] primetest
- - [ ] puzzle
+ - [x] pretty
+ - [x] primetest
+ - [x] puzzle
 
 ### Oct week 1
 
- - [ ] rewrite
+ - [x] rewrite
  - [ ] scc
  - [ ] secretary
 
