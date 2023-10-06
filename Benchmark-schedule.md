@@ -83,18 +83,18 @@
 ### Oct week 1
 
  - [x] rewrite
- - [ ] scc
- - [ ] secretary
+ - [x] scc
+ - [x] secretary
 
 ### Oct week 2
 
  - [ ] simple
- - [ ] sorting
- - [ ] sphere
+ - [x] sorting
+ - [x] sphere
 
 ### Oct week 3
 
- - [ ] treejoin
+ - [x] treejoin
  - [ ] *TODO*
  - [ ] *TODO*
  
