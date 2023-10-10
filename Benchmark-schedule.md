@@ -40,19 +40,19 @@
 ### Aug week 3
 
  - [x] cse
- - [ ] dom-lt (TODO: Map/Set)
+ - [ ] dom-lt (uses array)
  - [x] eliza
 
 ### Aug week 4
 
- - [ ] exact-reals (TODO: Ratio)
- - [x] expert (need fix)
- - [ ] fft2 (TODO: Complex numbers)
+ - [ ] exact-reals (too lazy)
+ - [ ] expert (too lazy)
+ - [ ] fft2 (too lazy)
 
 
 ### Aug week 5
 
- - [ ] fibheaps
+ - [ ] fibheaps (uses array)
  - [x] fish
  - [x] knights
 
@@ -88,7 +88,7 @@
 
 ### Oct week 2
 
- - [ ] simple
+ - [ ] simple (uses array)
  - [x] sorting
  - [x] sphere
 
